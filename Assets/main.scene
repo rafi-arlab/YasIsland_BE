@@ -39,7 +39,6 @@ entities:
         zFar: 1000
         renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
         isRootCamera: false
-        maskMaterial: {localId: 1, path: 4d58f928-8036-8ba4-aedc-d81774c8bc82--4d58f928-8036-8ba4-aedc-d81774c8bc82.material}
         sortMethod:
           __class: CameraSortMethod
           value: RENDERQUEUE_AND_DEPTH
@@ -53,7 +52,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 5}
+      - {localId: 4}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 4660260443602838698, b: 17222594840295126447}
@@ -77,7 +76,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 8}
+      - {localId: 15}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 5126105089743119024, b: 6523756192791205019}
@@ -125,7 +124,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 12}
+      - {localId: 17}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 5741460249489727255, b: 9282846259215881614}
@@ -149,7 +148,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 7}
+      - {localId: 6}
     layer: 0
   - __class: Entity
     name: !<str> Main Camera
@@ -157,7 +156,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 13}
+      - {localId: 18}
       - __class: Camera
         name: !<str> ""
         guid: {a: 5221731834475906126, b: 8199652849211631008}
@@ -198,7 +197,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 6}
+      - {localId: 5}
       - __class: JSScriptComponent
         name: !<str> ""
         guid: {a: 4675335832612711588, b: 1317532423702559930}
@@ -218,7 +217,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 9}
+      - {localId: 16}
       - __class: Camera
         name: !<str> ""
         guid: {a: 4831734657769439407, b: 1970019132563573676}
@@ -246,7 +245,6 @@ entities:
         zFar: 1000
         renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
         isRootCamera: false
-        maskMaterial: {localId: 1, path: f191db55-342d-709f-5b5d-910d78733d46--f191db55-342d-709f-5b5d-910d78733d46.material}
         sortMethod:
           __class: CameraSortMethod
           value: STRICT_SORT_ORDER
@@ -260,7 +258,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 27}
+      - {localId: 21}
       - __class: Camera
         name: !<str> ""
         guid: {a: 5044407408752658813, b: 17582122851106125490}
@@ -301,7 +299,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 28}
+      - {localId: 22}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 5593891602802592458, b: 1930989504282483859}
@@ -325,12 +323,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 30}
+      - {localId: 23}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5227642282106797614, b: 8778892045411981968}
         enabled: true
-        sortingOrder: 1
+        sortingOrder: 19
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -338,53 +336,7 @@ entities:
           __class: LightProbeBlendMode
           value: OFF
         entirePingPong: false
-        texture: {localId: 1, path: 00000000-0000-0000-0000-0000000000c0--00000000-0000-0000-0000-0000000000c0.png}
-        opacity: 1
-        color: {r: 1, g: 1, b: 1, a: 1}
-        size: {x: 10, y: 10}
-        pivot: {x: 0.5, y: 0.5}
-        flipX: false
-        flipY: false
-        stretchMode:
-          __class: ImageStretchMode
-          value: Fit
-        atlasIndex: 0
-        horizontalAlignment:
-          __class: LinearAlignment
-          value: Center
-        verticalAlignment:
-          __class: LinearAlignment
-          value: Center
-        imageMaterialProperties:
-          __class: Map
-          _ellipseX: 1
-          _ellipseY: 1
-          _filledRange: 1
-          _filledType: 0
-          _startPoint: 0
-        batchingEnabled: false
-        reservedField: {x: -1, y: -1, z: -1, w: -1}
-    layer: 0
-  - __class: Entity
-    name: !<str> 2D Scene Object
-    guid: {a: 5652965258644393629, b: 17885285812776201640}
-    scene: {localId: 1}
-    selfvisible: true
-    components:
-      - {localId: 11}
-      - __class: ImageRenderer
-        name: !<str> ""
-        guid: {a: 5181309697019394067, b: 10214571452026437789}
-        enabled: true
-        sortingOrder: 0
-        autoSortingOrder: true
-        useFrustumCulling: true
-        receiveShadow: true
-        lightProbeBlendMode:
-          __class: LightProbeBlendMode
-          value: OFF
-        entirePingPong: false
-        texture: {localId: 1, path: 00000000-0000-0000-0000-000000000024--00000000-0000-0000-0000-000000000024.png}
+        texture: {localId: 1, path: 3af76df0-5377-9ba2-2978-3d723b2e5e64--3af76df0-5377-9ba2-2978-3d723b2e5e64.png}
         opacity: 1
         color: {r: 1, g: 1, b: 1, a: 1}
         size: {x: 10, y: 10}
@@ -417,7 +369,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 31}
+      - {localId: 7}
     layer: 0
   - __class: Entity
     name: !<str> Audio Player
@@ -425,7 +377,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 32}
+      - {localId: 8}
       - __class: DynamicComponent
         name: !<str> AudioComponent
         guid: {a: 4916177477716815650, b: 10518821159199856298}
@@ -441,6 +393,1335 @@ entities:
             mute: false
             playMode: !<str> Once
             resourcePath: !<str> ""
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> UI
+    guid: {a: 5229951687352552739, b: 3510312956866329741}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 24}
+    layer: 0
+  - __class: Entity
+    name: !<str> GradTop
+    guid: {a: 4868468809003611518, b: 5317557433238701973}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 26}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5415795421853227666, b: 14311141068911715762}
+        enabled: true
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 606b7c2c-f447-b6c9-5c9c-c2285a85ef90--606b7c2c-f447-b6c9-5c9c-c2285a85ef90.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Stretch
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> GradBottom
+    guid: {a: 5517455990696279173, b: 17995905660482110616}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 27}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5707891029762201996, b: 9844100674269906067}
+        enabled: true
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 606b7c2c-f447-b6c9-5c9c-c2285a85ef90--606b7c2c-f447-b6c9-5c9c-c2285a85ef90.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: true
+        stretchMode:
+          __class: ImageStretchMode
+          value: Stretch
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> StartScreen
+    guid: {a: 5530097491803951825, b: 16987635588315233934}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 28}
+    layer: 0
+  - __class: Entity
+    name: !<str> Title
+    guid: {a: 5470350416190940784, b: 14159556774359609233}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 29}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4760926637847262244, b: 11643013707098875832}
+        enabled: true
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 044b8994-6980-250a-d0b9-5cb88dc2243b--044b8994-6980-250a-d0b9-5cb88dc2243b.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> Countdown
+    guid: {a: 4922367008863326836, b: 10066479476913651073}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 30}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4924391542399908776, b: 14518779337780348345}
+        enabled: true
+        sortingOrder: 4
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 93470dc8-82cf-9b2e-7f92-72893a7642cd--93470dc8-82cf-9b2e-7f92-72893a7642cd.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> TiltHint
+    guid: {a: 4626220641553254361, b: 13841254728472108938}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 31}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5116450966908722076, b: 18084782705537875607}
+        enabled: true
+        sortingOrder: 5
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 628bcdb2-6357-e08d-03e2-89d717474000--628bcdb2-6357-e08d-03e2-89d717474000.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> Rules
+    guid: {a: 5667409640926743067, b: 4416133266108181913}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 32}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5610850019681740069, b: 4670211250589725107}
+        enabled: true
+        sortingOrder: 6
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 28448afb-b8bb-f04a-5558-4fbf787d1da1--28448afb-b8bb-f04a-5558-4fbf787d1da1.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> GameScreen
+    guid: {a: 5668431282019820156, b: 17041476920066171837}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 33}
+    layer: 0
+  - __class: Entity
+    name: !<str> Question
+    guid: {a: 5050180033446466220, b: 12307490088373622683}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 34}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5640846032647753653, b: 14512896053898176180}
+        enabled: true
+        sortingOrder: 7
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: c8ab5e54-4761-c5f0-4d38-09b10fd34bab--c8ab5e54-4761-c5f0-4d38-09b10fd34bab.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> BtnTrue
+    guid: {a: 5208673714906387226, b: 13771893079316354217}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 35}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5527588008885041104, b: 10728281418013695393}
+        enabled: true
+        sortingOrder: 8
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 59188caa-e90d-25d3-152e-5b4c18c7f9c0--59188caa-e90d-25d3-152e-5b4c18c7f9c0.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> BtnFalse
+    guid: {a: 5326768213471708980, b: 12822310894252184491}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 36}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5310607378232443207, b: 11373442798609568914}
+        enabled: true
+        sortingOrder: 9
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 0ce9abcc-38b9-2ad3-2085-f58c63d79df1--0ce9abcc-38b9-2ad3-2085-f58c63d79df1.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> Badge
+    guid: {a: 5332822504424824645, b: 1486704398184463275}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 37}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5419425966778928311, b: 3710426855400375964}
+        enabled: true
+        sortingOrder: 10
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 6c5e6b63-c453-c82b-9680-5471a9f73806--6c5e6b63-c453-c82b-9680-5471a9f73806.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> Indicator
+    guid: {a: 5751123527015466861, b: 12042433774806752133}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 38}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4944805993960085806, b: 2076130472961321351}
+        enabled: true
+        sortingOrder: 11
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 8726093a-410e-b2a8-7784-0a5e2615929a--8726093a-410e-b2a8-7784-0a5e2615929a.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> Video
+    guid: {a: 4660075140552146104, b: 17214908007317577641}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 39}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4995718673577924805, b: 316346794414214324}
+        enabled: true
+        sortingOrder: 12
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 606b7c2c-f447-b6c9-5c9c-c2285a85ef90--606b7c2c-f447-b6c9-5c9c-c2285a85ef90.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Stretch
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+      - __class: MaskRenderer
+        name: !<str> ""
+        guid: {a: 5590628552768585690, b: 8407020303017260223}
+        enabled: true
+        sortingOrder: 13
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        masks:
+          - __class: MaskData
+            name: !<str> ""
+            guid: {a: 5286086270095474102, b: 13799231710334057622}
+            inverted: false
+            maskFeather: {x: 0, y: 0}
+            maskOpacity: 1
+            maskExpansion: 0
+            cornerRadius: 0.5
+            maskedCorners: 15
+    layer: 0
+  - __class: Entity
+    name: !<str> EndScreen
+    guid: {a: 5648169041762026796, b: 4300921933380328835}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 41}
+    layer: 0
+  - __class: Entity
+    name: !<str> FinalMessage
+    guid: {a: 5705052146859353710, b: 1762734448035389864}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 42}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4873683810175671051, b: 16402740702655836331}
+        enabled: true
+        sortingOrder: 15
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 639e5745-6a41-5d02-078b-3c9fba2b76e6--639e5745-6a41-5d02-078b-3c9fba2b76e6.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> ScoreCard
+    guid: {a: 5649792015412099430, b: 6052025551798548105}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 43}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 4871271494865548012, b: 11116199812958880643}
+        enabled: true
+        sortingOrder: 16
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: c0a294c1-0e8c-c3a1-7e05-6fecaf581be5--c0a294c1-0e8c-c3a1-7e05-6fecaf581be5.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> ScoreText
+    guid: {a: 4679944512003220709, b: 5356846504390533543}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 44}
+      - __class: Text
+        name: !<str> ""
+        guid: {a: 5626403976694766944, b: 17132284179561046410}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5284432428236765188, b: 4611854127893179057}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> 8/11
+            _lineBreakType: 3
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 0
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 1
+        enabled: true
+        sortingOrder: 17
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 46}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4954844333057187250, b: 14995062464429857964}
+            utf8: !<str> 8
+            initialPosition: {x: -679.675, y: 54.89581}
+            position: {x: -679.675, y: 54.89581}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 46}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4661214898258446117, b: 6868176384928724098}
+            utf8: !<str> /
+            initialPosition: {x: -136.0054, y: 0}
+            position: {x: -136.0054, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 46}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5498817897228106389, b: 9844416164115485368}
+            utf8: !<str> 1
+            initialPosition: {x: 277.0837, y: 55.43402}
+            position: {x: 277.0837, y: 55.43402}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 46}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4948273980382865973, b: 4301102396573617300}
+            utf8: !<str> 1
+            initialPosition: {x: 750.4365, y: 55.43402}
+            position: {x: 750.4365, y: 55.43402}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 46}
+        str: !<str> 8/11
+        richStr: !<str> 8/11
+        typeSettingParam: {localId: 49}
+        canvas: {localId: 50}
+        globalBackground: {localId: 51}
+        textLocale:
+          __class: TextLocale
+          value: RTLLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
+          __class: Map
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Replay
+    guid: {a: 5007332460292043989, b: 15756254176515350444}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 45}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5018498457720228362, b: 4183015843563171717}
+        enabled: true
+        sortingOrder: 18
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: a580c098-a5dc-f45b-7d8d-962e637f730d--a580c098-a5dc-f45b-7d8d-962e637f730d.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> GameManager
+    guid: {a: 5459131181355641622, b: 10962651270274583169}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 25}
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 4756385479718075127, b: 4781131169114327464}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5275150975881722114, b: 17245903925504824492}
+          properties:
+            __class: Map
+            answers:
+              - true
+              - true
+              - false
+              - true
+              - true
+              - false
+              - false
+              - true
+              - false
+              - true
+              - true
+            clipForQuestion:
+              - 0
+              - 1
+              - -1
+              - 2
+              - 3
+              - -1
+              - -1
+              - 4
+              - -1
+              - 5
+              - 6
+            clipTimeout: 10
+            clips:
+              - {localId: 1, path: 183f79ba-9f2b-b75d-d6f4-5364fffa5355}
+              - {localId: 1, path: 6817b8d2-0e6a-7270-5e40-8202124b53d6}
+              - {localId: 1, path: 0704f335-1a16-de34-5754-df34825d7f6f}
+              - {localId: 1, path: 7d853514-78f5-13f6-c6a3-ad6286dda65a}
+              - {localId: 1, path: 2550a07d-8074-c900-2898-cf6afb5a843b}
+              - {localId: 1, path: 20910388-fc98-b09d-b42e-b047f0f0844e}
+              - {localId: 1, path: 21754e6b-679a-55bf-619e-d23d00ec3545}
+            countdownObj: {localId: 30}
+            countdownStep: 1
+            countdownTextures:
+              - {localId: 1, path: 93470dc8-82cf-9b2e-7f92-72893a7642cd--93470dc8-82cf-9b2e-7f92-72893a7642cd.png}
+              - {localId: 1, path: 7a84306f-ea92-d718-92a2-ce339ef18583--7a84306f-ea92-d718-92a2-ce339ef18583.png}
+              - {localId: 1, path: d4bb1630-ddb4-7fda-f4df-646f1f2390d8--d4bb1630-ddb4-7fda-f4df-646f1f2390d8.png}
+            feedbackTime: 1.2
+            indicators:
+              - {localId: 1, path: 8726093a-410e-b2a8-7784-0a5e2615929a--8726093a-410e-b2a8-7784-0a5e2615929a.png}
+              - {localId: 1, path: fa26f11a-a02d-ef70-544d-5bb6758cbf97--fa26f11a-a02d-ef70-544d-5bb6758cbf97.png}
+              - {localId: 1, path: 242a5164-3cdf-5200-2c40-2581cbbb9933--242a5164-3cdf-5200-2c40-2581cbbb9933.png}
+              - {localId: 1, path: a480eb56-65a2-3e62-71a8-1a4cd1e5d70b--a480eb56-65a2-3e62-71a8-1a4cd1e5d70b.png}
+              - {localId: 1, path: 264cf068-1a19-9b18-c8d5-74e866a9a12c--264cf068-1a19-9b18-c8d5-74e866a9a12c.png}
+              - {localId: 1, path: 9507705f-1e48-b523-484c-b5d993ce5353--9507705f-1e48-b523-484c-b5d993ce5353.png}
+              - {localId: 1, path: edbc75a8-0a2e-c253-e89c-b426235c3fec--edbc75a8-0a2e-c253-e89c-b426235c3fec.png}
+              - {localId: 1, path: 2c23e0f2-7858-9609-d33a-570ad6d0e7d6--2c23e0f2-7858-9609-d33a-570ad6d0e7d6.png}
+              - {localId: 1, path: 3a840dd3-af80-2387-657b-0e27ef0bf452--3a840dd3-af80-2387-657b-0e27ef0bf452.png}
+              - {localId: 1, path: eadd52c1-ddea-3063-44f0-c8e14ecb5cc2--eadd52c1-ddea-3063-44f0-c8e14ecb5cc2.png}
+              - {localId: 1, path: cb74c47e-163f-03ff-52b1-a050f51a3082--cb74c47e-163f-03ff-52b1-a050f51a3082.png}
+            questions:
+              - {localId: 1, path: c8ab5e54-4761-c5f0-4d38-09b10fd34bab--c8ab5e54-4761-c5f0-4d38-09b10fd34bab.png}
+              - {localId: 1, path: 59818ae8-3901-ba93-14c2-5911446e7c02--59818ae8-3901-ba93-14c2-5911446e7c02.png}
+              - {localId: 1, path: e5bde962-e496-24bb-0c91-17d179fb5fdf--e5bde962-e496-24bb-0c91-17d179fb5fdf.png}
+              - {localId: 1, path: 313867ab-0a97-a4ec-3236-cc7cd5933606--313867ab-0a97-a4ec-3236-cc7cd5933606.png}
+              - {localId: 1, path: 0983f5c6-9c28-ef73-0f84-69623504de9a--0983f5c6-9c28-ef73-0f84-69623504de9a.png}
+              - {localId: 1, path: 4239c540-b732-2d44-5866-66a9eb559eaf--4239c540-b732-2d44-5866-66a9eb559eaf.png}
+              - {localId: 1, path: 3de06134-f832-3546-713b-798ab7b868bb--3de06134-f832-3546-713b-798ab7b868bb.png}
+              - {localId: 1, path: bf39f7a5-ddd5-5b19-1453-41ba0338060c--bf39f7a5-ddd5-5b19-1453-41ba0338060c.png}
+              - {localId: 1, path: 22468b0f-6b4d-7218-0a88-5e7de6091eea--22468b0f-6b4d-7218-0a88-5e7de6091eea.png}
+              - {localId: 1, path: f1f054f4-24cf-194c-1799-9dc1c155468e--f1f054f4-24cf-194c-1799-9dc1c155468e.png}
+              - {localId: 1, path: da7b9511-86e8-bbe1-a60f-97c93d005085--da7b9511-86e8-bbe1-a60f-97c93d005085.png}
+            swapTime: 0.3
+        enabled: true
+        className: !<str> ccd33da9-492c-2b36-7bb6-12a34d7a1e80
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5112206849838623104, b: 7966251851349786772}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5388647659429179910, b: 437217153101518757}
+          properties:
+            __class: Map
+            hold: 0.3
+            invert: false
+            rearm: 8
+            tapToPick: false
+            threshold: 15
+        enabled: true
+        className: !<str> 48245e95-533c-9f22-1998-9c04d593f071
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5541818889864920582, b: 1676425026054164905}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5560910856982637403, b: 16715761906016947116}
+          properties:
+            __class: Map
+            endScreen: {localId: 41}
+            fade: 0.3
+            gameScreen: {localId: 33}
+            startScreen: {localId: 28}
+        enabled: true
+        className: !<str> 9daeb786-8684-a04f-35eb-dd20e650b468
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 4791770443152395324, b: 17253384744624523908}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5348301647659354616, b: 2496377859589971628}
+          properties:
+            __class: Map
+            badgeObj: {localId: 37}
+            badgeOffset: 16
+            buttonOffset: 125
+            dimOpacity: 0.5
+            falseBtn: {localId: 36}
+            falseOff: {localId: 1, path: 0ce9abcc-38b9-2ad3-2085-f58c63d79df1--0ce9abcc-38b9-2ad3-2085-f58c63d79df1.png}
+            falseOn: {localId: 1, path: 712c761c-5666-6d9e-d2d8-f930547738d5--712c761c-5666-6d9e-d2d8-f930547738d5.png}
+            goodTex: {localId: 1, path: 6c5e6b63-c453-c82b-9680-5471a9f73806--6c5e6b63-c453-c82b-9680-5471a9f73806.png}
+            indicatorObj: {localId: 38}
+            leanGrow: 0.08
+            questionObj: {localId: 34}
+            slideTime: 0.35
+            trueBtn: {localId: 35}
+            trueOff: {localId: 1, path: 59188caa-e90d-25d3-152e-5b4c18c7f9c0--59188caa-e90d-25d3-152e-5b4c18c7f9c0.png}
+            trueOn: {localId: 1, path: 6f056037-6acc-6742-f93e-a13771ef6d0e--6f056037-6acc-6742-f93e-a13771ef6d0e.png}
+            wrongTex: {localId: 1, path: fb0bf3ea-2c1f-ed4b-b26c-0d0ea2fb88de--fb0bf3ea-2c1f-ed4b-b26c-0d0ea2fb88de.png}
+        enabled: true
+        className: !<str> 3f759966-d764-2b11-37a0-bb766b7869ae
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5332393149956078304, b: 8996875047757863313}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4754671568739982524, b: 8333530279093433757}
+          properties:
+            __class: Map
+            pictureObj: {localId: 40}
+            popTime: 0.3
+            videoObj: {localId: 39}
+        enabled: true
+        className: !<str> 3d6c162d-2b82-5cb5-38e7-4d348badacbd
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5556921926797915896, b: 15035095812207158930}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4926897466746584642, b: 9386532130575367600}
+          properties:
+            __class: Map
+            pulse: 0.06
+            replayBtn: {localId: 45}
+            scoreText: {localId: 44}
+            tapDelay: 0.6
+        enabled: true
+        className: !<str> e5632625-00a7-6c55-28d2-361fff41cb7e
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 4862202364337072399, b: 15513083052298063000}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5295512269901158563, b: 4379538784013968520}
+          properties:
+            __class: Map
+            correctObj: {localId: 11}
+            finalObj: {localId: 13}
+            logPlays: false
+            loopDelay: 0.2
+            loopDelayFirst: 1.2
+            loopFade: 0.15
+            loopObj: {localId: 14}
+            loopVolume: 70
+            startObj: {localId: 10}
+            tickObj: {localId: 9}
+            wrongObj: {localId: 12}
+        enabled: true
+        className: !<str> 4e8b2b49-f3e2-d7ed-a151-ca2da27bcc3a
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Binding
+    guid: {a: 5014164551489225714, b: 15149694924225986194}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 20}
+      - __class: DynamicComponent
+        name: !<str> FaceBinding
+        guid: {a: 4716856247510260407, b: 9155995308989520787}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5184770692797648757, b: 10505893234375645352}
+          properties:
+            __class: Map
+            algorithmNode: !<str> facefitting_3d_0
+            algorithmType: 1
+            anchorType: 0
+            customAnchorPoint: {x: 0, y: 0, z: 0}
+            enableCustomBindingInput: false
+            faceFittingFOV: 0
+            faceIndex: 0
+            graphName: !<str> AlSubGraph_Thu17Dec2026154518GMT165mzl1
+        enabled: true
+        className: !<str> FaceBinding
+    layer: 0
+  - __class: Entity
+    name: !<str> Head Tracker
+    guid: {a: 4727114774784641256, b: 16658692365384538262}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 19}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4737334512447952976, b: 6641523859812558749}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000708}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> VideoPicture
+    guid: {a: 4826405394757945517, b: 16884898342985191608}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 40}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5480521966558486005, b: 11810783620852554928}
+        enabled: true
+        sortingOrder: 14
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 183f79ba-9f2b-b75d-d6f4-5364fffa5355}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Stretch
+        atlasIndex: 0
+        horizontalAlignment:
+          __class: LinearAlignment
+          value: Center
+        verticalAlignment:
+          __class: LinearAlignment
+          value: Center
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+        batchingEnabled: false
+        reservedField: {x: -1, y: -1, z: -1, w: -1}
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Countdown Tick
+    guid: {a: 5613544881704822111, b: 4404546418252268416}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 9}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 5643008431314300240, b: 17173980491018412223}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5059423559009069483, b: 17516740087753650314}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Once
+            resourcePath: !<str> audio/ebc2e272-9e03-d59b-37c4-14ca07fe7efe.mp3
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Game Start
+    guid: {a: 5365931802276555896, b: 7727194301772950941}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 10}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 5534854469083148029, b: 4015493586420168592}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5571198491843498046, b: 4800095003701924526}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Once
+            resourcePath: !<str> audio/509349cc-7add-97a4-0bc3-1c89128ca4d8.mp3
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Correct
+    guid: {a: 4618022685164671272, b: 11865696061777296773}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 11}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 5675935884244349691, b: 7155037306187541161}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4911743830580866917, b: 14843999430941138566}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Once
+            resourcePath: !<str> audio/f5ad491e-aa34-31f9-8545-dadeb7bfdf7d.mp3
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Wrong
+    guid: {a: 5360953724966849146, b: 4086464769005271707}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 12}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 4886507652304931057, b: 850570339434954632}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5630284815063114790, b: 268879927661145751}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Once
+            resourcePath: !<str> audio/45a4615c-b7fe-4e8e-6275-ad956cef3ab4.mp3
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Final Score
+    guid: {a: 5424736579115688577, b: 5470514147430831523}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 13}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 5236059045531967897, b: 143373979614578071}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5019255844131589577, b: 6329239006584009088}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Once
+            resourcePath: !<str> audio/7a70acda-99e5-8edf-831a-d34b2e40d024.mp3
+            volume: 100
+        enabled: true
+        className: !<str> AudioComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> SFX Thinking Loop
+    guid: {a: 5733791708040471168, b: 10068596562975068804}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 14}
+      - __class: DynamicComponent
+        name: !<str> AudioComponent
+        guid: {a: 5542075803206522814, b: 6644923037093421482}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4967319151065515091, b: 13181034961467767478}
+          properties:
+            __class: Map
+            autoPlay: false
+            isMobilePreview: false
+            loopCount: 1
+            mute: false
+            playMode: !<str> Infinity
+            resourcePath: !<str> audio/361c09d3-0860-0123-6050-2b7ea4d39c72.mp3
             volume: 100
         enabled: true
         className: !<str> AudioComponent
@@ -487,7 +1768,7 @@ children:
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &5
+--- !Transform &4
 name: !<str> ""
 guid: {a: 5123302227331141539, b: 7587318471420405647}
 enabled: true
@@ -495,35 +1776,131 @@ localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 children:
+  - {localId: 5}
   - {localId: 6}
   - {localId: 7}
-  - {localId: 31}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &6
+--- !Transform &5
 name: !<str> ""
 guid: {a: 5153257688403037013, b: 16235676080682173106}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 5}
+parent: {localId: 4}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &7
+--- !Transform &6
 name: !<str> ""
 guid: {a: 5189671504040886896, b: 15306510303607215785}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 5}
+parent: {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &7
+name: !<str> ""
+guid: {a: 4999409949176199001, b: 1975698878130084500}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 4}
+children:
+  - {localId: 8}
+  - {localId: 9}
+  - {localId: 10}
+  - {localId: 11}
+  - {localId: 12}
+  - {localId: 13}
+  - {localId: 14}
 mobility:
   __class: Mobility
   value: Dynamic
 --- !Transform &8
+name: !<str> ""
+guid: {a: 4828493696955197988, b: 9249858882411082627}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &9
+name: !<str> ""
+guid: {a: 5681434683646358418, b: 16258428969046248320}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &10
+name: !<str> ""
+guid: {a: 5316715049451212638, b: 3224503104065087144}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &11
+name: !<str> ""
+guid: {a: 5475917920244457992, b: 11089107714670128554}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> ""
+guid: {a: 4689910231939738744, b: 9979088800983260051}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> ""
+guid: {a: 4803140290176173676, b: 10486306624406467997}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &14
+name: !<str> ""
+guid: {a: 5468260087833085432, b: 14384093239723961514}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &15
 name: !<str> ""
 guid: {a: 5713894924962688845, b: 18404978233284172946}
 enabled: true
@@ -531,30 +1908,127 @@ localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 children:
-  - {localId: 9}
-  - {localId: 11}
+  - {localId: 16}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &9
+--- !Transform &16
 name: !<str> ""
 guid: {a: 5354925933314224755, b: 12994409418858128569}
 enabled: true
 localPosition: {x: 0, y: 0, z: 40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 8}
+parent: {localId: 15}
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &11
+--- !Transform &17
 name: !<str> ""
-guid: {a: 5466753282598375386, b: 1362263172578821806}
+guid: {a: 5489437065541754772, b: 5021870717173835160}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 8}
+children:
+  - {localId: 18}
+  - {localId: 20}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &18
+name: !<str> ""
+guid: {a: 5422894252039213377, b: 5740949846465508993}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 19}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &19
+name: !<str> ""
+guid: {a: 5632572931130152587, b: 6752732605361658547}
+enabled: true
+localPosition: {x: 0, y: 0, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 18}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &20
+name: !<str> ""
+guid: {a: 5448002341626517882, b: 8329232988900527233}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &21
+name: !<str> ""
+guid: {a: 5655478532903734171, b: 8942231647218743998}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 22}
+children:
+  - {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &22
+name: !<str> ""
+guid: {a: 5545747233812479778, b: 4556576878454754194}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 21}
+  - {localId: 23}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !ScreenTransform &23
+name: !<str> ""
+guid: {a: 5231383818046353177, b: 1314397381361449859}
+enabled: true
+localPosition: {x: 0, y: 15, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 22}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 480}
+sizeDelta: {x: 260, y: 82}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &24
+name: !<str> ""
+guid: {a: 5082158529180881825, b: 16752046634596045214}
+enabled: true
+localPosition: {x: 0, y: 0, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 21}
+children:
+  - {localId: 25}
+  - {localId: 26}
+  - {localId: 27}
+  - {localId: 28}
+  - {localId: 33}
+  - {localId: 41}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -564,91 +2038,623 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !Transform &12
+--- !ScreenTransform &25
 name: !<str> ""
-guid: {a: 5489437065541754772, b: 5021870717173835160}
+guid: {a: 5561044073793401596, b: 10464629802118642365}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-children:
-  - {localId: 13}
+parent: {localId: 24}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &13
-name: !<str> ""
-guid: {a: 5422894252039213377, b: 5740949846465508993}
-enabled: true
-localPosition: {x: 0, y: 0, z: 40}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
-mobility:
-  __class: Mobility
-  value: Dynamic
---- !Transform &27
-name: !<str> ""
-guid: {a: 5655478532903734171, b: 8942231647218743998}
-enabled: true
-localPosition: {x: 0, y: 0, z: 40}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 28}
-mobility:
-  __class: Mobility
-  value: Dynamic
---- !Transform &28
-name: !<str> ""
-guid: {a: 5545747233812479778, b: 4556576878454754194}
-enabled: true
-localPosition: {x: 0, y: 0, z: 0}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-children:
-  - {localId: 27}
-  - {localId: 30}
-mobility:
-  __class: Mobility
-  value: Dynamic
---- !ScreenTransform &30
-name: !<str> ""
-guid: {a: 5231383818046353177, b: 1314397381361449859}
-enabled: true
-localPosition: {x: 0, y: 16.875, z: 0}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 28}
-mobility:
-  __class: Mobility
-  value: Dynamic
-anchoredPosition: {x: 0, y: 540}
-sizeDelta: {x: 100, y: 100}
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
 pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !Transform &31
+--- !ScreenTransform &26
 name: !<str> ""
-guid: {a: 4999409949176199001, b: 1975698878130084500}
+guid: {a: 5601046925635354258, b: 3872860996032116882}
+enabled: true
+localPosition: {x: 0, y: 14.89062, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 476.5}
+sizeDelta: {x: 720, y: 327}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &27
+name: !<str> ""
+guid: {a: 4767689561522682165, b: 8788625022492041101}
+enabled: true
+localPosition: {x: 0, y: -14.89062, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 24}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -476.5}
+sizeDelta: {x: 720, y: 327}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &28
+name: !<str> ""
+guid: {a: 5312462229918153282, b: 14678963317947896722}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 5}
+parent: {localId: 24}
 children:
+  - {localId: 29}
+  - {localId: 30}
+  - {localId: 31}
   - {localId: 32}
 mobility:
   __class: Mobility
   value: Dynamic
---- !Transform &32
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &29
 name: !<str> ""
-guid: {a: 4828493696955197988, b: 9249858882411082627}
+guid: {a: 5475110825321927848, b: 17191752951666783664}
+enabled: true
+localPosition: {x: 0, y: 12.03125, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 385}
+sizeDelta: {x: 545, y: 61}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &30
+name: !<str> ""
+guid: {a: 5256671934817713148, b: 4315434694377018785}
+enabled: true
+localPosition: {x: 0, y: 10.0625, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 322}
+sizeDelta: {x: 363, y: 56}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &31
+name: !<str> ""
+guid: {a: 5517241884152462586, b: 7689725887114084770}
+enabled: true
+localPosition: {x: 0, y: -3.4375, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -110}
+sizeDelta: {x: 189, y: 190}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &32
+name: !<str> ""
+guid: {a: 5390484511752378444, b: 11056172953467398278}
+enabled: true
+localPosition: {x: 0, y: -8.28125, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -265}
+sizeDelta: {x: 488, y: 113}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &33
+name: !<str> ""
+guid: {a: 4901170762120202441, b: 17934171689900246448}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 31}
+parent: {localId: 24}
+children:
+  - {localId: 34}
+  - {localId: 35}
+  - {localId: 36}
+  - {localId: 37}
+  - {localId: 38}
+  - {localId: 39}
 mobility:
   __class: Mobility
   value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &34
+name: !<str> ""
+guid: {a: 5045825446745426257, b: 5359056166540076948}
+enabled: true
+localPosition: {x: 0, y: 11.25, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 360}
+sizeDelta: {x: 531, y: 108}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &35
+name: !<str> ""
+guid: {a: 5099076044870037675, b: 13346260576449798538}
+enabled: true
+localPosition: {x: -3.90625, y: 7.96875, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: -125, y: 255}
+sizeDelta: {x: 219, y: 78}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &36
+name: !<str> ""
+guid: {a: 4819204702662191389, b: 10303386013663411113}
+enabled: true
+localPosition: {x: 3.90625, y: 7.96875, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 125, y: 255}
+sizeDelta: {x: 219, y: 78}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &37
+name: !<str> ""
+guid: {a: 5701354938191990411, b: 16935883391121878148}
+enabled: true
+localPosition: {x: -0.5, y: 7.96875, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: -16, y: 255}
+sizeDelta: {x: 54, y: 54}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &38
+name: !<str> ""
+guid: {a: 4630356417304255671, b: 12370940529921414321}
+enabled: true
+localPosition: {x: 0, y: -10.3125, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -330}
+sizeDelta: {x: 200, y: 43}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &39
+name: !<str> ""
+guid: {a: 5576853750360031893, b: 3157387864759297712}
+enabled: true
+localPosition: {x: 0, y: -4.6875, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 33}
+children:
+  - {localId: 40}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -150}
+sizeDelta: {x: 575, y: 323}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &40
+name: !<str> ""
+guid: {a: 5037824045915339351, b: 7239278659310311811}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 39}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 575, y: 323}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &41
+name: !<str> ""
+guid: {a: 4946289086133520695, b: 702908134917180339}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 24}
+children:
+  - {localId: 42}
+  - {localId: 43}
+  - {localId: 44}
+  - {localId: 45}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &42
+name: !<str> ""
+guid: {a: 5156435058547506993, b: 4913701272174599098}
+enabled: true
+localPosition: {x: 0, y: 12.03125, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 41}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 385}
+sizeDelta: {x: 564, y: 66}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &43
+name: !<str> ""
+guid: {a: 5482100052742939312, b: 9231893593168415121}
+enabled: true
+localPosition: {x: 0, y: -7.34375, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 41}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -235}
+sizeDelta: {x: 255, y: 134}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &44
+name: !<str> ""
+guid: {a: 4794128764954824422, b: 6722564958425194931}
+enabled: true
+localPosition: {x: 0, y: -8.0625, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 41}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: -258}
+sizeDelta: {x: 240, y: 80}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: true
+--- !ScreenTransform &45
+name: !<str> ""
+guid: {a: 4841652278205941378, b: 192994212674231229}
+enabled: true
+localPosition: {x: 6.40625, y: -7.34375, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 41}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 205, y: -235}
+sizeDelta: {x: 89, y: 89}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !LetterStyle &46
+name: !<str> ""
+guid: {a: 5742224554042684159, b: 11105641936031837110}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/Bold.ttf
+fontSize: 258.3333435058594
+fontPixelSize: 0
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 47}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+innerShadows:
+  - {localId: 48}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &47
+name: !<str> ""
+guid: {a: 5418459633209602057, b: 16264867763577317554}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5237089426025715119, b: 608760227598551194}
+  properties:
+    __class: Map
+    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0.07, g: 0.07, b: 0.07, a: 1}
+gradientColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &48
+name: !<str> ""
+guid: {a: 5232264614816386463, b: 1328911648547547065}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 4780443723494549509, b: 1785098033620913546}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: false
+alpha: 0.8999999761581421
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.05000000074505806
+shadowAngle: -30
+shadowFeather: 0
+shadowDiffuse: -1
+--- !TextTypeSettingParam &49
+name: !<str> ""
+guid: {a: 5618174729263437252, b: 11821153615503698365}
+textAdaptiveCanvasEnabled: true
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+paragraphSpacing: 0
+paragraphIndent: 0
+isFirstParaIndentEnabled: true
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 4800, y: 1600}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 400
+autoFontSizeMin: 100
+numberOfLines: 0
+containerSize: {x: 4800, y: 1600}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+subWrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: FixedSize
+autoLayoutMaxHeight: -1
+--- !TextCanvas &50
+name: !<str> ""
+guid: {a: 5001114103618029585, b: 6432073006790281346}
+textRect: {x: -2400, y: -453.1597, w: 4800, h: 906.3195}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -2400, y: -453.1597, w: 4800, h: 906.3195}
+--- !TextBackground &51
+name: !<str> ""
+guid: {a: 4900275846646133028, b: 15056088817232550845}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear

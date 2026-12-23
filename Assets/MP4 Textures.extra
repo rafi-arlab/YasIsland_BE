@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "bef40245-385d-5682-8336-18f3e6d4be84",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "MP4 Textures",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

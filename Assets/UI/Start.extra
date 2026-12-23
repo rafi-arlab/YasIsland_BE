@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "1c2d6ab2-872e-ba96-d5a9-683c6d183fa2",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Start",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

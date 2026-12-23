@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "6817b8d2-0e6a-7270-5e40-8202124b53d6",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q02_turbo_track_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "c5aac285-5355-e650-6a7c-e2d923ed4182",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

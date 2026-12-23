@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "2550a07d-8074-c900-2898-cf6afb5a843b",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q08_ymc_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "dea32a3b-fe30-f5c0-2305-d7a5c10cc511",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

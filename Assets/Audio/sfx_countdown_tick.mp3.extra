@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "ebc2e272-9e03-d59b-37c4-14ca07fe7efe",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "sfx_countdown_tick",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "references": []
+  }
+]

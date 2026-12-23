@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "7fb5152f-22af-7dc5-60fb-a00e02c8291d",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q04_wb_world_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

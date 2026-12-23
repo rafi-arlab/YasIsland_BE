@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "48245e95-533c-9f22-1998-9c04d593f071",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "TiltInput",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

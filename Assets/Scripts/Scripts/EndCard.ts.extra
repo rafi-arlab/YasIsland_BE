@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "e5632625-00a7-6c55-28d2-361fff41cb7e",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "EndCard",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

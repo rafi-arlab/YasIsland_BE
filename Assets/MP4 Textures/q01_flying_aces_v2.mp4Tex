@@ -1,0 +1,47 @@
+%YAML 1.1
+--- !TextureDelegate &1
+name: !<str> q01_flying_aces_v2
+guid: {a: 5114134975488857223, b: 4560977351370602931}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5117662668276521458, b: 9534818277418153135}
+  properties:
+    __class: Map
+    JSClassName: !<str> Mp4TextureProvider
+    loopCount: -1
+    videoAsset: {localId: 1, path: 210d3bf3-bf9c-c6aa-e9cd-b7a68dda8053--210d3bf3-bf9c-c6aa-e9cd-b7a68dda8053.video}
+width: 0
+height: 0
+depth: 0
+internalFormat:
+  __class: InternalFormat
+  value: RGBA8
+dataType:
+  __class: DataType
+  value: U8norm
+builtinType:
+  __class: BuiltInTextureType
+  value: NORAML
+enableMipmap: true
+filterMin:
+  __class: FilterMode
+  value: LINEAR
+filterMag:
+  __class: FilterMode
+  value: LINEAR
+filterMipmap:
+  __class: FilterMipmapMode
+  value: NONE
+wrapModeS:
+  __class: WrapMode
+  value: CLAMP
+wrapModeT:
+  __class: WrapMode
+  value: CLAMP
+wrapModeR:
+  __class: WrapMode
+  value: CLAMP
+maxAnisotropy: 1
+delegateData:
+  __class: Map

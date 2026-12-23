@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "361c09d3-0860-0123-6050-2b7ea4d39c72",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "sfx_thinking_loop",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "references": []
+  }
+]

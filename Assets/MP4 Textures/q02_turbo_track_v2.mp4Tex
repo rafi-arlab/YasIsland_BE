@@ -1,0 +1,47 @@
+%YAML 1.1
+--- !TextureDelegate &1
+name: !<str> q02_turbo_track_v2
+guid: {a: 5648359319856018377, b: 5587960466503420332}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5441464581574912551, b: 16690214211361076110}
+  properties:
+    __class: Map
+    JSClassName: !<str> Mp4TextureProvider
+    loopCount: -1
+    videoAsset: {localId: 1, path: c5aac285-5355-e650-6a7c-e2d923ed4182--c5aac285-5355-e650-6a7c-e2d923ed4182.video}
+width: 0
+height: 0
+depth: 0
+internalFormat:
+  __class: InternalFormat
+  value: RGBA8
+dataType:
+  __class: DataType
+  value: U8norm
+builtinType:
+  __class: BuiltInTextureType
+  value: NORAML
+enableMipmap: true
+filterMin:
+  __class: FilterMode
+  value: LINEAR
+filterMag:
+  __class: FilterMode
+  value: LINEAR
+filterMipmap:
+  __class: FilterMipmapMode
+  value: NONE
+wrapModeS:
+  __class: WrapMode
+  value: CLAMP
+wrapModeT:
+  __class: WrapMode
+  value: CLAMP
+wrapModeR:
+  __class: WrapMode
+  value: CLAMP
+maxAnisotropy: 1
+delegateData:
+  __class: Map

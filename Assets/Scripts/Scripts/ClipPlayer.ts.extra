@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "3d6c162d-2b82-5cb5-38e7-4d348badacbd",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "ClipPlayer",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

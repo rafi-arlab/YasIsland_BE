@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "dea32a3b-fe30-f5c0-2305-d7a5c10cc511",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q08_ymc_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

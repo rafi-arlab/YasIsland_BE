@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "ccd33da9-492c-2b36-7bb6-12a34d7a1e80",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "YasFlow",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

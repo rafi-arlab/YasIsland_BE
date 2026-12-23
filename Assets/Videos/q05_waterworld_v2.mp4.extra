@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "2a550d40-c400-785d-df49-23fbe02a83a3",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q05_waterworld_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

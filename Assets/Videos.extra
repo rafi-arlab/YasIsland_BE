@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "13cb51eb-5c35-85b6-a356-fbf5121619ab",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Videos",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

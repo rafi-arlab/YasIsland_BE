@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "0704f335-1a16-de34-5754-df34825d7f6f",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q04_wb_world_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "7fb5152f-22af-7dc5-60fb-a00e02c8291d",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

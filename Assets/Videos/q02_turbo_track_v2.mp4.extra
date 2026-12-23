@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "c5aac285-5355-e650-6a7c-e2d923ed4182",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q02_turbo_track_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

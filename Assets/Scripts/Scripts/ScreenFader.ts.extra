@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "9daeb786-8684-a04f-35eb-dd20e650b468",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "ScreenFader",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "210d3bf3-bf9c-c6aa-e9cd-b7a68dda8053",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q01_flying_aces_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

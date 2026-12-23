@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "5d031550-544b-90e2-526a-6fb875be81df",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q01_flying_aces",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-0000000001c0",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

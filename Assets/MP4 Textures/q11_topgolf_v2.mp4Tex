@@ -1,0 +1,47 @@
+%YAML 1.1
+--- !TextureDelegate &1
+name: !<str> q11_topgolf_v2
+guid: {a: 5658672226182983028, b: 10592443840893048507}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5251392334382327590, b: 15789643041423561393}
+  properties:
+    __class: Map
+    JSClassName: !<str> Mp4TextureProvider
+    loopCount: -1
+    videoAsset: {localId: 1, path: d99e56b7-d3db-c09a-4b4b-19e40251a17f--d99e56b7-d3db-c09a-4b4b-19e40251a17f.video}
+width: 0
+height: 0
+depth: 0
+internalFormat:
+  __class: InternalFormat
+  value: RGBA8
+dataType:
+  __class: DataType
+  value: U8norm
+builtinType:
+  __class: BuiltInTextureType
+  value: NORAML
+enableMipmap: true
+filterMin:
+  __class: FilterMode
+  value: LINEAR
+filterMag:
+  __class: FilterMode
+  value: LINEAR
+filterMipmap:
+  __class: FilterMipmapMode
+  value: NONE
+wrapModeS:
+  __class: WrapMode
+  value: CLAMP
+wrapModeT:
+  __class: WrapMode
+  value: CLAMP
+wrapModeR:
+  __class: WrapMode
+  value: CLAMP
+maxAnisotropy: 1
+delegateData:
+  __class: Map

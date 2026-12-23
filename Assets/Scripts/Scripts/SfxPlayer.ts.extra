@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "4e8b2b49-f3e2-d7ed-a151-ca2da27bcc3a",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "SfxPlayer",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

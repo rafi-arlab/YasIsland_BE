@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "079a5828-960d-3b51-f5f6-952c75e08507",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Indicator",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "7d853514-78f5-13f6-c6a3-ad6286dda65a",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q05_waterworld_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "2a550d40-c400-785d-df49-23fbe02a83a3",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

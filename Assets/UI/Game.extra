@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "e008ca8e-b09a-feec-8364-ba5010746f5e",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Game",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

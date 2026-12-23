@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "3f759966-d764-2b11-37a0-bb766b7869ae",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "AnswerView",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

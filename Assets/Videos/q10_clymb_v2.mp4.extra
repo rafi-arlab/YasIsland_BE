@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "90b3a110-6ebc-6c4b-4516-77305fcaabe2",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q10_clymb_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

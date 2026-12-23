@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "21754e6b-679a-55bf-619e-d23d00ec3545",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q11_topgolf_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "d99e56b7-d3db-c09a-4b4b-19e40251a17f",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

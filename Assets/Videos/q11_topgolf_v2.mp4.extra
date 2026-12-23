@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "d99e56b7-d3db-c09a-4b4b-19e40251a17f",
+      "b": ""
+    },
+    "extraType": "ResItemMP4",
+    "name": "q11_topgolf_v2",
+    "version": "0.1.0",
+    "rttiType": "VideoAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "alphaBlend": false,
+    "videoFileMD5": "",
+    "objGuid": "",
+    "references": []
+  }
+]

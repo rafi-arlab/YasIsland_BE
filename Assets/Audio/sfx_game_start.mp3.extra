@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "509349cc-7add-97a4-0bc3-1c89128ca4d8",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "sfx_game_start",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "references": []
+  }
+]

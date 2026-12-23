@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "f5ad491e-aa34-31f9-8545-dadeb7bfdf7d",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "sfx_correct",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "references": []
+  }
+]

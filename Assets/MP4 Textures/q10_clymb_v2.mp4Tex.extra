@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "20910388-fc98-b09d-b42e-b047f0f0844e",
+      "b": ""
+    },
+    "extraType": "ResItemMp4Texture",
+    "name": "q10_clymb_v2",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\assets\\jsAssets\\default.mp4Tex",
+    "references": [
+      {
+        "guid": "90b3a110-6ebc-6c4b-4516-77305fcaabe2",
+        "propertyName": "videoAsset"
+      }
+    ]
+  }
+]

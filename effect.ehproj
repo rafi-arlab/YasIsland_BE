@@ -1,7 +1,7 @@
 {
   "name": "",
-  "lastModified": "Mon, 15 Jun 2026 08:45:17 GMT",
-  "version": "5.11.1",
+  "lastModified": "Thu, 17 Dec 2026 15:46:30 GMT",
+  "version": "5.15.0",
   "renderNames": {
     "0": "Default Layer",
     "1": "Live Only Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 17362350929,
-  "durationCreation": 22902844,
-  "durationBackground": 5250896,
+  "durationToCreate": 33371623175,
+  "durationCreation": 35388158,
+  "durationBackground": 14464723,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -88,15 +88,17 @@
   "projectID": "5e3899b5-5137-d582-e941-41f5b9004ef1",
   "isNewCreatedProject": true,
   "LastVideoInput": {
-    "type": "preview_face",
-    "name": "preview_face_idle||1",
+    "type": "preview_camera",
+    "name": "ASUS FHD webcam",
     "index": 0,
-    "resourceUrl": "./BuiltinResource/preview/video/preview_face/idle/1person_faceidle_1.mp4"
+    "resourceUrl": ""
   },
   "fromNewUserGuide": false,
   "soundStartTime": 0,
-  "selectedIdList": [],
-  "lastSceneView": 0,
+  "selectedIdList": [
+    "amz:Guid(5733791708040471168, 10068596562975068804)"
+  ],
+  "lastSceneView": 1,
   "effectSize": 1783905,
   "effectPackagePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\submit\\package\\effect.zip",
   "perfTested": true,
@@ -106,5 +108,10 @@
   },
   "autoResetEffect": false,
   "soundSelectedDuration": 0,
-  "preUpgradeVersion": "5.11.1"
+  "preUpgradeVersion": "5.15.0",
+  "orionSDKVersion": "9.4.0",
+  "aiAssisted": true,
+  "aiAgents": [
+    "claude-code"
+  ]
 }
